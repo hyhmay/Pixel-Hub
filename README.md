@@ -1,1 +1,4 @@
-包含了一个html文件和压缩包，你可以只下载html文件来预览像素画。或者下载压缩包查看完整项目。
+NotreDame_Ousia_Godot是Godot开源项目
+NotreDame_Project是巴黎圣母院初版场景
+Emberleaf_Objects是室内场景图集
+Ousia_v10, Kri_v10, Reimu_v10是人物动画图集
